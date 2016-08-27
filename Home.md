@@ -7,4 +7,4 @@
 
 기본 URL : http://localhost:4567/
 
-1. [User API](https://github.com/bigstark/hippo-drink-water/wiki/1.-User-API)
+1. [User API](https://github.com/mash-up-kr/bob-percent-backend/wiki/1.-User-API)
